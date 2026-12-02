@@ -1,161 +1,118 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bithiah Koshy</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+<title>Bithiah Koshy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
 
-    html, body {
-      margin: 0;
-      padding: 0;
-    }
+<style>
+body {
+  margin: 0;
+  font-family: ms gothic;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
 
-    html {
-      -webkit-text-size-adjust: 100%;
-    }
+.container {
+  display: flex;
+  justify-content: flex-start;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 160px 24px 60px;      /* Replaces the <br> tags with clean top/bottom spacing */
+}
 
-    body {
-      min-height: 100vh;
-      background: #f7f3ea;
-      color: #1f2a26;
-      font-family: Georgia, "Palatino Linotype", Palatino, "Times New Roman", serif;
-      font-size: 16px;
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-    }
+.content {
+  display: flex;
+  justify-content: space-between; /* Pushes bio left and interests right */
+  align-items: flex-start;
+  gap: 60px;
+  width: 100%;
+}
 
-    main {
-      width: 100%;
-      max-width: 600px;
-      margin: 0 auto;
-      padding: clamp(40px, 8vh, 96px) clamp(20px, 5vw, 32px) clamp(56px, 10vh, 120px);
-      text-align: left;
-    }
+.bio {
+  text-align: left;
+  max-width: 420px;
+  line-height: 1.5;
+}
 
-    h1 {
-      margin: 0 0 15px;
-      color: #1b4d3e;
-      font-size: clamp(24px, 5vw, 32px);
-      font-weight: 500;
-      letter-spacing: 0.01em;
-    }
+.interests {
+  text-align: left;              /* Keeps text readable while positioned on the right */
+  max-width: 480px;
+  line-height: 1.5;
+}
 
-    p {
-      margin: 0;
-      overflow-wrap: break-word;
-    }
+h1 {
+  margin: 0 0 15px;
+  color: #1b4d3e;
+  font-size: clamp(22px, 3vw, 28px);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
 
-    a {
-      overflow-wrap: anywhere;
-    }
+.interests p:first-child {
+  margin-top: 6px;               /* Aligns the first heading cleanly with your h1 baseline */
+}
 
-    hr {
-      border: none;
-      border-top: 1px solid #d8d0c2;
-      width: 100%;
-      margin: 0;
-    }
+img {
+  max-width: 400px;
+  height: auto;
+  margin-left: 120px;
+}
 
-    nav.social {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      width: 100%;
-      margin-top: 4px;
-      gap: 12px 28px;
-    }
-
-    nav.social a {
-      color: #1f2a26;
-      text-decoration: none;
-      font-size: 13px;
-      font-variant: small-caps;
-      letter-spacing: 0.12em;
-      padding: 6px 0;
-      white-space: nowrap;
-    }
-
-    nav.social a:hover {
-      color: #1b4d3e;
-      text-decoration: underline;
-      text-underline-offset: 4px;
-      text-decoration-thickness: 1px;
-    }
-
-    @media (min-width: 720px) {
-      body {
-        font-size: 16px;
-      }
-
-      nav.social {
-        flex-wrap: nowrap;
-        gap: 0;
-      }
-
-      nav.social a {
-        padding: 4px 0;
-      }
-    }
-
-    @media (max-width: 519px) {
-      body {
-        font-size: 15px;
-        line-height: 1.6;
-      }
-
-      nav.social {
-        justify-content: flex-start;
-        column-gap: 28px;
-        row-gap: 4px;
-      }
-
-      nav.social a {
-        letter-spacing: 0.08em;
-        font-size: 13px;
-      }
-    }
-  </style>
+/* Stacks columns vertically on smaller screens */
+@media (max-width: 820px) {
+  .container {
+    padding-top: 60px;
+  }
+  .content {
+    flex-direction: column;
+    gap: 32px;
+  }
+}
+</style>
 </head>
 <body>
-  <main>
-    <h1>Bithiah Koshy</h1>
-    <p>A 19-year-old incoming law student (LLB).</p>
-   <br>
-   <p><b>Law</b></p>
-   <p>I'm yet to commence my law studies and it's far too early to commit to a specific area of law. Fundamentally, I believe in the protection of individual digital sovereignty and civil liberties, as well as the preservation of Australian natural resources and the right to farm.</p>
-   
-   <br>
-   <p><b>Blockchain infrastructure</b></p>
-   <p>Since 2023, I've been collaborating with web3 protocols and founders on technical marketing focused on infra and stables—here's a <a href="https://bithiah.notion.site/Bithiah-s-Writing-11036112212c80419531c3427aa0d602" target="_blank">non-exhaustive list</a> of public writing. I also run <a href="https://stablecoinmusings.substack.com/" target="_blank">Stablecoin Musings</a>, a newsletter on policies around stablecoins, CBDCs and related FMIs (on hiatus). </p>
-   <br>
-   <p>Writing/written for: 
-    <a href="https://chainstack.com" target="_blank">Chainstack</a>,
-    <a href="https://www.coingecko.com/author/Bithiah%20Koshy" target="_blank">CoinGecko</a>,
-    <a href="https://www.dewhales.com/" target="_blank">Dewhales Capital</a>,
-    <a href="https://www.gelato.cloud/" target="_blank">Gelato Network</a>,
-    <a href="https://shoalresearch.xyz/" target="_blank">Shoal Research</a>,
-    <a href="http://reya.network" target="_blank">ReyaChain</a>,
-    <a href="https://www.communitylabs.com/" target="_blank">Community Labs</a> and
-    <a href="https://x.com/2077Research/status/1868702981228839312" target="_blank">2077 Research</a>.
-</p>
-<br>
-   <p><b>Farming systems and agribusiness</b></p>
-   <p>Running on a near fortnightly basis, <a href="https://www.linkedin.com/newsletters/7479529509512183808/?displayConfirmation=true" target="_blank">R-Ag</a> is a newsletter focused on the broader Australian agribusiness landscape and other relevant topics I find interesting.</p>
-   <br>
-   <p>For a little over two months, I studied agriculture at <a href="https://www.melbournepolytechnic.edu.au/locations/northern-lodge-at-eden-park/" target="_blank">Northern Lodge</a>, learning as much as I could on cattle management and cropping.
-   </p>
-   <br>
-   <p><b>Sports</b></p>
-  <p>An avid road/gravel cyclist, I love riding on country roads (occassionally with my local bunch). In between study sessions, I run with <a href="https://herculesrunningandtri.com/" target="_blank" rel="noopener">Hercules Running & Tri Club</a> on Zwift or on local trails. In the past, I was a national-level fencer (foilist) amongst <a href="https://bithiah.notion.site/Hobbies-11036112212c809c93f2d1fed1064a49" target="_blank">other things</a>.</p>
-  <br>
-  <p>Find me on <a href="https://www.linkedin.com/in/bitkoshy/" target="_blank" rel="noopener">LinkedIn</a>, <a href="https://www.instagram.com/bkoshy.ag/" target="_blank" rel="noopener">Instagram</a>, <a href="https://t.me/bithiahk" target="_blank" rel="noopener">Telegram</a>, <a href="https://x.com/bithiahkoshy" target="_blank" rel="noopener">X</a> and <a href="https://github.com/bkpleb" target="_blank" rel="noopener">Github</a>.</p>
+
+<div class="container">
+  <div class="content">
+    
+    <!-- Left Column: Name & Bio -->
+    <div class="bio">
+      <h1>Bithiah Koshy</h1>
+      <p>An incoming first-year law student at RMIT Law School (class of 2029), concurrently studying agribusiness at the University of Tasmania.</p>
+      <p>My legal interests include natural resources law, environmental law, cyber law and securities law. </p>
+      <p>I'm particularly interested in the intersection of emerging technologies with applications in agriculture and the legal and regulatory frameworks surrounding them.</p>
+      <br>
+      <br>
+      <p>Find me on: <a href="https://www.linkedin.com/in/bitkoshy/" target="_blank" rel="noopener">LinkedIn</a>, <a href="https://www.instagram.com/bkoshy.ag/" target="_blank" rel="noopener">Instagram</a>, <a href="https://t.me/bithiahk" target="_blank" rel="noopener">Telegram</a>, <a href="https://github.com/bkpleb" target="_blank" rel="noopener">Github</a>, <a href="https://x.com/bithiahkoshy" target="_blank" rel="noopener">X</a></p>
      
-    </nav>
-  </main>
+    </div>
+
+    <!-- Right Column: Interests -->
+    <div class="interests">
+      <p><b><i>AgTech, farming systems & agribusiness </i></b></p>
+      <p>Running on a near fortnightly basis, <a href="https://www.linkedin.com/newsletters/7479529509512183808/?displayConfirmation=true" target="_blank">Reimagining-Ag</a> is a newsletter focused on the broader Australian agribusiness and agtech landscape as well as other relevant topics I find interesting.</p>
+      <p>In addition, I'm studying agribusiness at the University of Tasmania to further my understanding and interest. I'm especially drawn towards agricultural commodities and grain trading.</p>
+      <p>Previously, I studied agriculture at <a href="https://www.melbournepolytechnic.edu.au/locations/northern-lodge-at-eden-park/" target="_blank">Northern Lodge</a>, learning as much as I could on cattle management and cropping.</p>
+      
+      <p><b><i>Blockchain infrastructure </i></b></p>
+      <p>Since 2023, I've been collaborating with web3 protocols and founders on technical marketing focused on infra and stablecoin payment systems—here's a <a href="https://bithiah.notion.site/Bithiah-s-Writing-11036112212c80419531c3427aa0d602" target="_blank">non-exhaustive list</a> of public writing. I also run <a href="https://stablecoinmusings.substack.com/" target="_blank">Stablecoin Musings</a>, a newsletter on policies around stablecoins, CBDCs and related FMIs on an adhoc basis.</p>
+      <p>Writing/written for: 
+        <a href="https://chainstack.com" target="_blank">Chainstack</a>,
+        <a href="https://www.coingecko.com/author/Bithiah%20Koshy" target="_blank">CoinGecko</a>,
+        <a href="https://www.dewhales.com/" target="_blank">Dewhales Capital</a>,
+        <a href="https://www.gelato.cloud/" target="_blank">Gelato Network</a>,
+        <a href="https://shoalresearch.xyz/" target="_blank">Shoal Research</a>,
+        <a href="http://reya.network" target="_blank">ReyaChain</a>,
+        <a href="https://www.communitylabs.com/" target="_blank">Community Labs</a> and
+        <a href="https://x.com/2077Research/status/1868702981228839312" target="_blank">2077 Research</a>.
+      </p>
+      <p><b><i>Other</i></b></p>
+      <p>An avid road/gravel cyclist, I love riding on country roads (occassionally with my local bunch). In the past, I was a national-level fencer (foilist) amongst <a href="https://bithiah.notion.site/Hobbies-11036112212c809c93f2d1fed1064a49" target="_blank">other things</a>.</p>
+    </div>
+
+  </div>
+</div>
+
 </body>
 </html>
